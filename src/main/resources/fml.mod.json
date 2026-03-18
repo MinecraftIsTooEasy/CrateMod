@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "cratemod",
+  "version": "${version}",
+  "depends": {
+    "fishmodloader": ">=3.4.1"
+  },
+  "environment": "*",
+  "name": "Crate Mod",
+  "description": "原作Varied Commodities",
+  "authors": [
+    "Debris",
+    "Noppes"
+  ],
+  "entrypoints": {
+    "main": [
+      "moddedmite.cratemod.CrateMod"
+    ]
+  },
+  "mixins": [
+    "cratemod.mixins.json"
+  ]
+}

@@ -1,0 +1,6 @@
+tile.oak_crate.name=Oak Crate
+tile.spruce_crate.name=Spruce Crate
+tile.birch_crate.name=Birch Crate
+tile.jungle_crate.name=Jungle Crate
+
+container.crate=Crate

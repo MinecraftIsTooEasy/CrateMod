@@ -1,0 +1,6 @@
+tile.oak_crate.name=橡木板条箱
+tile.spruce_crate.name=云杉木板条箱
+tile.birch_crate.name=白桦木板条箱
+tile.jungle_crate.name=丛林木板条箱
+
+container.crate=板条箱
